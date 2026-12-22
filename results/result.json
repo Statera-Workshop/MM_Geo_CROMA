@@ -1,0 +1,17 @@
+{
+ "name": "pub_croma",
+ "group": "PUB_A",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "loads, stable output (example input only)",
+ "metric": "output shape",
+ "value": null,
+ "chance": null,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.006,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-22 15:49",
+ "notes": "CROMA (Fuller et al. 2023) base, use_croma.py + antofuller/CROMA weights, SAR + optical at 120 px; code https://github.com/antofuller/CROMA; output (2, 768); example input only (no matching data on the server); seed 777"
+}
